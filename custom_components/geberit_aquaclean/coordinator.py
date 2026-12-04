@@ -868,6 +868,12 @@ class AquaCleanCoordinator(DataUpdateCoordinator):
             "alba_descaling_device_relock_remaining_cycles": misc.get("descaling_device_relock_remaining_cycles"),
             "alba_descaling_device_lock_status_raw": misc.get("descaling_device_lock_status_raw"),
             "alba_descaling_device_lock_status":     misc.get("descaling_device_lock_status"),
+            # Storage water heater (fast poll) and error codes (slow poll)
+            "alba_water_heater_temperature":  misc.get("water_heater_temperature_c"),
+            "alba_water_heater_duty_cycle":   misc.get("water_heater_duty_cycle_pct"),
+            "alba_water_heater_state_raw":    misc.get("water_heater_state_raw"),
+            "alba_water_heater_setpoint":     misc.get("water_heater_setpoint_level"),
+            "alba_error_codes":               ", ".join(misc.get("error_codes") or []) or "None",
             "alba_unaccounted_shower_cycles":        misc.get("unaccounted_shower_cycles"),
             "alba_timestamp_last_descaling":         misc.get("timestamp_last_descaling"),
             "alba_timestamp_last_descaling_request": misc.get("timestamp_last_descaling_request"),

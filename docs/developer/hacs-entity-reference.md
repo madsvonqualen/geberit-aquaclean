@@ -58,6 +58,11 @@ ESPHome only = only when an ESPHome BLE proxy is configured.
 | `sensor.geberit_aquaclean_alba_active_intensity` | Active Spray Intensity | Alba only | r:DpId 571  w:DpId 570 |
 | `sensor.geberit_aquaclean_alba_active_position` | Active Spray Position | Alba only | r:DpId 573  w:DpId 572 |
 | `sensor.geberit_aquaclean_alba_active_temperature` | Active Water Temperature | Alba only | r:DpId 575  w:DpId 574 |
+| `sensor.geberit_aquaclean_alba_water_heater_temperature` | Water Heater Temperature | Alba only | DpId 739 |
+| `sensor.geberit_aquaclean_alba_water_heater_duty_cycle` | Water Heater Duty Cycle | Alba only | DpId 741 |
+| `sensor.geberit_aquaclean_alba_water_heater_state_raw` | Water Heater State | Alba only | DpId 738 (enum, raw) |
+| `sensor.geberit_aquaclean_alba_water_heater_setpoint` | Water Heater Setpoint Level | Alba only | DpId 801 |
+| `sensor.geberit_aquaclean_alba_error_codes` | Error Codes | Alba only | DpId 93, 764-766, 789-790, 820, 982 |
 | `sensor.geberit_aquaclean_alba_fus_version` | FUS Version | Alba only | DpId 785 (3 instances) |
 | `sensor.geberit_aquaclean_alba_geberit_loader_version` | Geberit Loader Version | Alba only | DpId 786 (2 instances) |
 | `sensor.geberit_aquaclean_alba_wireless_stack_version` | Wireless Stack Version | Alba only | DpId 787 (3 instances) |

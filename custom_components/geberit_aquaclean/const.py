@@ -112,6 +112,9 @@ ALBA_WIRED_DPIDS: frozenset[int] = frozenset({
     592,  # DESCALING_CYCLES                    → sensor
     607,  # USER_DETECTION_STATUS               → binary_sensor (fast SPL poll, data_array[0])
     689,  # STATISTIC_COUNTER_TOTAL             → sensor (instanced)
+    738,  # STOR_WTR_HEATER_TEMPERATURE         → sensor (heater state enum)
+    739,  # STOR_WTR_HEATER_TEMPERATURE_VALUE   → sensor (°C)
+    741,  # STOR_WTR_HEATER_DUTY_CYCLE          → sensor (%)
     764,  # WATER_HEATER_ERROR_STATUS           → binary_sensor
     765,  # LEVEL_CONTROL_ERROR_STATUS          → binary_sensor
     766,  # USER_DETECTION_ERROR_STATUS         → binary_sensor
@@ -122,6 +125,7 @@ ALBA_WIRED_DPIDS: frozenset[int] = frozenset({
     789,  # WATER_PUMP_ERROR_STATUS             → binary_sensor
     790,  # SPRAY_ARM_DRIVE_ERROR_STATUS        → binary_sensor
     795,  # DEMO_MODE                           → binary_sensor
+    801,  # STOR_WTR_HEATER_TEMPERATURE_SETPOINT → sensor (level)
     796,  # PRODUCT_REGISTRATION_LEVEL          → sensor
     803,  # SHOWROOM_MODE                       → binary_sensor
     810,  # DRY_RUN_MODE                        → binary_sensor

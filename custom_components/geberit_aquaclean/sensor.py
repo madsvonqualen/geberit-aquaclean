@@ -83,6 +83,13 @@ ALBA_SENSORS: list[tuple] = [
     ("alba_active_intensity",                        "Active Spray Intensity",            None, None,                          SensorStateClass.MEASUREMENT,      "mdi:water-boiler"),            # r:DpId 571  w:DpId 570
     ("alba_active_position",                         "Active Spray Position",             None, None,                          SensorStateClass.MEASUREMENT,      "mdi:arrow-left-right"),        # r:DpId 573  w:DpId 572
     ("alba_active_temperature",                      "Active Water Temperature",          None, None,                          SensorStateClass.MEASUREMENT,      "mdi:thermometer-water"),       # r:DpId 575  w:DpId 574
+    # Storage water heater — observed on a real Alba; heats only while a user is seated
+    ("alba_water_heater_temperature",                "Water Heater Temperature",          "°C", SensorDeviceClass.TEMPERATURE, SensorStateClass.MEASUREMENT,      "mdi:thermometer-water"),       # DpId 739
+    ("alba_water_heater_duty_cycle",                 "Water Heater Duty Cycle",           "%",  None,                          SensorStateClass.MEASUREMENT,      "mdi:radiator"),                # DpId 741
+    ("alba_water_heater_state_raw",                  "Water Heater State",                None, None,                          None,                              "mdi:water-boiler"),            # DpId 738 (enum, raw)
+    ("alba_water_heater_setpoint",                   "Water Heater Setpoint Level",       None, None,                          SensorStateClass.MEASUREMENT,      "mdi:thermometer-chevron-up"),  # DpId 801
+    # Active error bits as Geberit-Home-App codes, e.g. "02FC03" = DpId 764 bit 3
+    ("alba_error_codes",                             "Error Codes",                       None, None,                          None,                              "mdi:alert-circle-outline"),    # DpId 93, 764-766, 789-790, 820, 982
     # Version strings from instanced DpIds 785–787
     ("alba_fus_version",                             "FUS Version",                       None, None,                          None,                              "mdi:chip"),                    # DpId 785 (3 instances)
     ("alba_geberit_loader_version",                  "Geberit Loader Version",            None, None,                          None,                              "mdi:chip"),                    # DpId 786 (2 instances)
